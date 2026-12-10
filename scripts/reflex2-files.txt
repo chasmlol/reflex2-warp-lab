@@ -1,0 +1,7 @@
+regex:(?i)(^|/)sl\.[^/]+\.(dll|json|license|txt)$
+regex:(?i)(^|/)nvngx[^/]*\.(dll|bin|json)$
+regex:(?i)(^|/)nvlowlatency[^/]*\.dll$
+regex:(?i)(^|/)nvapi[^/]*\.dll$
+regex:(?i)(^|/)gfsdk[^/]*\.dll$
+regex:(?i)(^|/)[^/]*(reflex|framewarp|frame_warp|latewarp|late_warp|streamline)[^/]*\.(dll|bin|json|ini|txt|license)$
+regex:(?i)/(streamline|reflex|framewarp|latewarp)[^/]*/.*\.(dll|bin|json|ini|txt|license)$

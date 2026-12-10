@@ -1,0 +1,18 @@
+# Files pulled from the game. NVIDIA's binaries are never committed here.
+finals-reflex2/
+*.dll
+
+# Fetched third-party code (ImGui, NGX SDK headers and import library)
+deps/
+
+# Build output
+build/
+bin/
+dev/
+*.log
+*.bmp
+
+# Reverse-engineering output (decompiler listings and extracted kernels are NVIDIA's code)
+re-out/
+*.i64
+*.ptx
